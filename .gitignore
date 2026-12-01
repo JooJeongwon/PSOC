@@ -1,0 +1,7 @@
+.DS_Store
+*.tar.gz
+**/.openai/
+**/.git
+.env
+.env.*
+node_modules/
